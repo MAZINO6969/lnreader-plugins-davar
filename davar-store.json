@@ -1,0 +1,11 @@
+[
+  {
+    "id": "DavarScans",
+    "name": "Davar Scans",
+    "site": "https://www.davarscans.com/",
+    "lang": "English",
+    "version": "1.0.0",
+    "url": "https://raw.githubusercontent.com/MAZINO6969/lnreader-plugins-davar/plugins/v3.0.0/.js/src/plugins/english/davarScans.js",
+    "iconUrl": "https://raw.githubusercontent.com/MAZINO6969/lnreader-plugins-davar/plugins/v3.0.0/public/static/siteNotAvailable.png"
+  }
+]
