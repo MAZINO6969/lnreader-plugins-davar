@@ -118,7 +118,7 @@ class DavarScans implements Plugin.PluginBase {
 
     let hasNextPage = true;
     while (hasNextPage) {
-      chapterPage('.chapter-list a.chapter-row').each((_, el) => {
+      chapterPage('a.chapter-row').each((_, el) => {
         const row = chapterPage(el);
 
         const path = row.attr('href')?.trim() || '';
